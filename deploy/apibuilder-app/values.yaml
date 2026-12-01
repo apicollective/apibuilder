@@ -4,7 +4,7 @@ fullnameOverride: "apibuilder-app"
 team: foundation
 
 image:
-  repository: flowcommerce/apibuilder-app
+  repository: 479720515435.dkr.ecr.us-east-1.amazonaws.com/flowcommerce/apibuilder-app
 
 resources:
   limits:
