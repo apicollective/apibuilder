@@ -44,7 +44,8 @@ podTemplate(
           pgImage: "flowcommerce/bentest-postgresql:latest",
           componentargs: "${jsondata}",
           sbtOnMain: "${sbtOnMain}",
-          sbtTest: "no"
+          sbtTest: "no",
+          compileOnce: true
           // => optional
           //orgName: "flowvault"
           // SBT test
